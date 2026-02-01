@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PowerBI Embed Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <nav class="sidebar">
+      <button id="menu-toggle-btn" class="sidebar-header">Menu</button>
+
+      <ul class="menu">
+        <li class="menu-item">
+          <button class="menu-toggle">Item 1</button>
+          <ul class="submenu">
+            <li><a href="#" data-key="item1-sub1">Submenu 1-1</a></li>
+            <li><a href="#" data-key="item1-sub2">Submenu 1-2</a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <button class="menu-toggle">Item 2</button>
+          <ul class="submenu">
+            <li><a href="#" data-key="item2-sub1">Submenu 2-1</a></li>
+            <li><a href="#" data-key="item2-sub2">Submenu 2-2</a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <button class="menu-toggle">Item 3</button>
+          <ul class="submenu">
+            <li><a href="#" data-key="item3-sub1">Submenu 3-1</a></li>
+            <li><a href="#" data-key="item3-sub2">Submenu 3-2</a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <button class="menu-toggle">Item 4</button>
+          <ul class="submenu">
+            <li><a href="#" data-key="item4-sub1">Submenu 4-1</a></li>
+            <li><a href="#" data-key="item4-sub2">Submenu 4-2</a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <button class="menu-toggle">Item 5</button>
+          <ul class="submenu">
+            <li><a href="#" data-key="item5-sub1">Submenu 5-1</a></li>
+            <li><a href="#" data-key="item5-sub2">Submenu 5-2</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="content">
+      <header class="page-header">
+        <div class="header-left">
+          <div class="logo-company">
+            <button id="logo-btn" class="logo-btn" title="Go to Home"><img src="logo_4.png" alt="Company Logo" class="logo"></button>
+            <div class="company-title">Your Company</div>
+          </div>
+          <h1 id="page-title">Main Page</h1>
+        </div>
+      </header>
+
+      <section class="embed-area">
+        <iframe id="powerbi-frame" title="PowerBI Embed" src="" frameborder="0" allowfullscreen></iframe>
+      </section>
+
+      <section class="description-area">
+        <h3>Report Description</h3>
+        <p id="page-description">Select a menu item to view a report.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "main": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_MAIN_REPORT",
+    "description": "Main dashboard showing an overview of key metrics and performance indicators across all departments."
+  },
+  "item1-sub1": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_1_1",
+    "description": "Sales performance analysis by region, including revenue trends, top products, and customer acquisition metrics."
+  },
+  "item1-sub2": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_1_2",
+    "description": "Quarterly sales forecasts and targets with year-over-year comparison and market share analysis."
+  },
+  "item2-sub1": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_2_1",
+    "description": "Customer satisfaction scores, feedback analysis, and net promoter score (NPS) trends."
+  },
+  "item2-sub2": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_2_2",
+    "description": "Customer retention rates, churn analysis, and lifetime value metrics segmented by customer group."
+  },
+  "item3-sub1": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_3_1",
+    "description": "Operational efficiency metrics including process cycle times, resource utilization, and cost per unit."
+  },
+  "item3-sub2": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_3_2",
+    "description": "Quality assurance metrics, defect rates, and compliance audit results across production facilities."
+  },
+  "item4-sub1": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_4_1",
+    "description": "Financial overview with budget vs. actual spending, revenue streams, and profit margin analysis."
+  },
+  "item4-sub2": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_4_2",
+    "description": "Cash flow projections, accounts receivable aging, and balance sheet trends for the fiscal year."
+  },
+  "item5-sub1": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_5_1",
+    "description": "Human resources analytics including headcount trends, employee engagement scores, and turnover rates."
+  },
+  "item5-sub2": {
+    "url": "https://app.powerbi.com/view?r=PLACEHOLDER_5_2",
+    "description": "Training and development metrics, skills gap analysis, and employee performance evaluations."
+  }
+}
